@@ -29,27 +29,77 @@ I build full-stack web apps with the **MERN stack** (MongoDB, Express, React, No
 
 **Languages**
 
-[![Languages](https://skillicons.dev/icons?i=ts,js,py,php,dart,html,css)](https://skillicons.dev)
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" /><br><sub>TypeScript</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" /><br><sub>JavaScript</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=py" width="48" height="48" alt="Python" /><br><sub>Python</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=php" width="48" height="48" alt="PHP" /><br><sub>PHP</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=dart" width="48" height="48" alt="Dart" /><br><sub>Dart</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" /><br><sub>HTML5</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" /><br><sub>CSS3</sub></td>
+  </tr>
+</table>
 
 **Frontend**
 
-[![Frontend](https://skillicons.dev/icons?i=react,nextjs,redux,tailwind,vite,vue,flutter)](https://skillicons.dev)
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" /><br><sub>React</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js" /><br><sub>Next.js</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" /><br><sub>Redux</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=tailwind" width="48" height="48" alt="Tailwind" /><br><sub>Tailwind</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=bootstrap" width="48" height="48" alt="Bootstrap" /><br><sub>Bootstrap</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" /><br><sub>Vite</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vue" width="48" height="48" alt="Vue 3" /><br><sub>Vue 3</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=flutter" width="48" height="48" alt="Flutter" /><br><sub>Flutter</sub></td>
+  </tr>
+</table>
 
-**Backend & Databases**
+**Backend**
 
-[![Backend](https://skillicons.dev/icons?i=nodejs,express,nestjs,postgres,mongodb,prisma,redis,supabase,firebase)](https://skillicons.dev)
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" /><br><sub>Node.js</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=express" width="48" height="48" alt="Express" /><br><sub>Express</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" /><br><sub>NestJS</sub></td>
+  </tr>
+</table>
+
+**Databases**
+
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" /><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=mongodb" width="48" height="48" alt="MongoDB" /><br><sub>MongoDB</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=prisma" width="48" height="48" alt="Prisma" /><br><sub>Prisma</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=redis" width="48" height="48" alt="Redis" /><br><sub>Redis</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=supabase" width="48" height="48" alt="Supabase" /><br><sub>Supabase</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" /><br><sub>Firebase</sub></td>
+  </tr>
+</table>
 
 **Cloud & Tools**
 
-[![Tools](https://skillicons.dev/icons?i=aws,vercel,git,linux,vitest,sentry,sklearn)](https://skillicons.dev)
+<table>
+  <tr>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="AWS" /><br><sub>AWS</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vercel" width="48" height="48" alt="Vercel" /><br><sub>Vercel</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" /><br><sub>Git</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" /><br><sub>Linux</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=vitest" width="48" height="48" alt="Vitest" /><br><sub>Vitest</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=sentry" width="48" height="48" alt="Sentry" /><br><sub>Sentry</sub></td>
+    <td align="center" width="90"><img src="https://skillicons.dev/icons?i=sklearn" width="48" height="48" alt="scikit-learn" /><br><sub>scikit-learn</sub></td>
+  </tr>
+</table>
 
 <details>
 <summary><b>Full skill list</b></summary>
 
 - **Languages:** TypeScript, JavaScript, Python, SQL, PHP, Dart, HTML5, CSS3
-- **Frontend:** React 19, Next.js (App Router, RSC), Redux Toolkit, Zustand, Tailwind CSS, Vite, Vue 3, Flutter
+- **Frontend:** React 19, Next.js (App Router, RSC), Redux Toolkit, Zustand, Tailwind CSS, Bootstrap, Vite, Vue 3, Flutter
 - **Backend:** Node.js, Express, NestJS, REST APIs, WebSockets (Socket.IO), OAuth 2.0, JWT, Auth.js, Zod
-- **Databases:** PostgreSQL, MongoDB, Prisma, Mongoose, Redis (Upstash), Supabase, Firebase
+- **Databases:** PostgreSQL, Neon (serverless Postgres), MongoDB, Prisma, Mongoose, Redis (Upstash), Supabase, Firebase
 - **Cloud & DevOps:** AWS (EC2, VPC, EBS, IAM), Vercel, Render, Sentry, Vitest, Git, Linux
 - **Integrations:** Stripe, Cloudinary, Puppeteer, Brevo, OpenRouter
 - **AI / ML:** LLM integration, prompt engineering, scikit-learn
